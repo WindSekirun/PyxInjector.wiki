@@ -18,3 +18,9 @@ private void changeTextEditText(EditText editText, CharSequence s, int start, in
     txtName3.setText(String.format("changeTextEditText:: s = %s, start = %d, before = %d, count = %d", s, start, before, count));
 }
 ```
+
+
+**EditTextChangeTrigger**
+* EditTextChangeTrigger.AFTER : invoke when TextWatcher.afterTextChanged(Editable s) is called
+* EditTextChangeTrigger.BEFORE : invoke when TextWatcher.beforeTextChanged(CharSequence s, int start, int count, int after) is called
+* EditTextChangeTrigger.TEXT (DEFAULT, OMISSIBLE) : invoke when TextWatcher.onTextChanged(CharSequence s, int start, int before, int count) is called
